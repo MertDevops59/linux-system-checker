@@ -13,9 +13,9 @@ def check_ram():
 
 
     if ram_doluluk <= 80:
-        return (f"Ram kullanımı normal %{ram_doluluk:.1f}")
+        return (f"RAM usage normal {ram_doluluk:.1f}%")
     else:
-        return (f"Ram kullanımı Yüksek %{ram_doluluk:.1f}")
+        return (f"RAM usage high {ram_doluluk:.1f}%")
 
 if __name__=="__main__":
     print (check_ram())

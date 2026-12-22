@@ -18,11 +18,11 @@ def check_disk():
 
     if disk_doluluk is not None:
         if disk_doluluk >=80:
-            return (f"Disk Dolmak üzere %{disk_doluluk}")
+            return (f"Disk almost full {disk_doluluk}%")
         else:
-            return (f"Disk Doluluk  Normal %{disk_doluluk}")
+            return (f"Disk usage normal {disk_doluluk}%")
     else:
-        return ("Disk doluluk değeri okunamadı")
+        return ("Could not read disk usage")
 
 if __name__ == "__main__":
     print (check_disk())

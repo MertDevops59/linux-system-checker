@@ -3,9 +3,9 @@ from ram_alert  import check_ram
 from process_check import top_processes
 
 print ("=== LINUX SYSTEM CHECKER ===")
-print (f"Kullanıcı: {run_cmd(['whoami'])}")
-print (f"Çalışma Süresi: {run_cmd(['uptime','-p'])}")
-print (f"Bilgisayar: {run_cmd(['hostname'])}")
+print (f"User: {run_cmd(['whoami'])}")
+print (f"Uptime: {run_cmd(['uptime','-p'])}")
+print (f"Hostname: {run_cmd(['hostname'])}")
 
 
 
