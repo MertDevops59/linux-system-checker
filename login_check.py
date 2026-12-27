@@ -1,0 +1,18 @@
+
+def check_logins():
+
+    try:
+        with open("/var/log/auth.log") as f:
+            lines = f . readlines ()
+    except PermissionError:
+        print ("auth.log okunamadı sudo ile çalıştır")
+        return
+    except FileNotFoundError:
+        print ("auth.log Bulunamadı")
+        return
+    for  line in lines:
+        if  "Failed password" in line:
+            print (line)
+check_logins()
+
+
