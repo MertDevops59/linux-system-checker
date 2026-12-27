@@ -13,6 +13,6 @@ def check_logins():
     for  line in lines:
         if  "Failed password" in line:
             print (line)
-check_logins()
+
 
 
