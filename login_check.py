@@ -11,7 +11,7 @@ def check_logins():
         print ("auth.log Bulunamadı")
         return
     for  line in lines:
-        if  "Failed password" in line and "sshd-session":
+        if  "Failed password" in line and "sshd-session" in line:
             print (line)
 
 
