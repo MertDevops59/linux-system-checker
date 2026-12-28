@@ -13,6 +13,8 @@ def check_logins():
     for  line in lines:
         if  "Failed password" in line and "sshd-session" in line:
             print (line)
-
+            kelimeler = line.split()
+            print(kelimeler)
+check_logins()
 
 
