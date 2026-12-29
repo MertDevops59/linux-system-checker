@@ -8,6 +8,16 @@ def alert_login(ip):
     else:
         send_message("🔴 KIRMIZI ALARM! Tanımlı olmayan biri girdi: " + ip)
 
+def last_login():
+    ip = None
+    with open("/var/log/auth.log") as f:
+        for line in f:
+            if "Accepted password" in line and "sshd-session" in line:
+                words = line.split()
+                ip = words[words.index("from") + 1]
+    return ip
+
 if __name__ == "__main__":
-    alert_login("192.168.56.102")
-    alert_login("192.168.56.1")
+    ip = last_login()
+    if ip:
+        alert_login(ip)
