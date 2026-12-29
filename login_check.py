@@ -24,7 +24,6 @@ def check_logins():
             print(ip, "→", sayac[ip], "hatalı deneme")
     else:
         print("Hatalı giriş yok")
-
-check_logins()
-
+if __name__=="__main__":
+    check_logins()
 
